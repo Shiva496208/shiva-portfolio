@@ -1,0 +1,278 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@500&family=Roboto+Condensed&display=swap');
+
+@font-face {
+  font-family: "MyFont";
+  src: url("\assets\Magistral-Medium.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@500&family=Roboto+Condensed&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+.main{
+    width: 100%;
+    /* display: flex; */
+    /* justify-content: center; */
+}
+.detail{
+    /* width: 50%;  */
+    /* height: 30px; */
+    /* background-color: bisque;
+    border: 1px solid black; */
+    display: flex;
+    flex-direction: column;
+    /* align-items: center; */
+    gap: 30px;
+    color: white;
+}
+.profile{
+    /* width: 100%; */
+    /* height: 30px; */
+    /* background-color: bisque; */
+border: 1px solid rgba(255, 255, 255, 0.1);
+    display: flex;
+    /* gap: 10px; */
+    /* justify-content: center; */
+    /* padding: 0px 16px; */
+    margin-top: 80px;
+    /* position: relative; */
+    border-left: none;
+    border-right: none;
+    
+   
+}
+.profile .pleft{
+   /* border: 1px solid rgba(255, 255, 255, 0.3); */
+    border-right :1px solid rgba(255, 255, 255, 0.1);
+    flex: 0.5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+  
+}
+.profile .pleft .img{
+    height:150px;
+    width: 150px;
+    border-radius: 50%;
+    background-color: wheat;
+   
+}
+.pleft img{
+   height:150px;
+    width: 150px; 
+      border-radius: 50%;
+      
+}
+.profile .pright{
+    /* align-items: baseline; */
+    /* position: absolute; */
+    bottom: 18px;
+    left: 180px;
+    /* border-left: 1px solid rgba(255, 255, 255, 0.1); */
+    flex: 2;
+      display: flex;
+      justify-content: end;
+      flex-direction: column;
+      /* gap: 10px; */
+      /* padding: 20px 0px; */
+     /* align-items: center;  */
+font-family: 'Inter', sans-serif;
+
+    /* width: 100%; */
+    /* font-family:"Myfont",Magistral-Medium.ttf ; */
+}
+.up{
+     border-top: 1px solid rgba(255, 255, 255, 0.1);
+     /* border-bottom: 1px solid rgba(255, 255, 255, 0.1); */
+     padding: 8px 8px;
+}
+.down{
+    display: flex;
+     border-top: 1px solid rgba(255, 255, 255, 0.1);
+     color: #aaaaaa;
+     padding: 6px 6px;
+     gap: 10px;
+       position: relative;
+  overflow: hidden;
+     
+}
+.down .animate{
+     animation: slideDown 3s infinite;
+/* transition: opacity 0.4s ease; */
+}
+@keyframes slideDown {
+  0% {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  15% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  85% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(100%);
+    opacity: 0;
+  }
+}
+.detail .info{
+display: flex;
+flex-direction: column;
+/* width: 100%; */
+/* background:aqua; */
+ padding: 16px 16px;
+ border: 1px solid rgba(255, 255, 255, 0.1);
+ gap: 10px;
+ /* margin-top: 30px; */
+ border-right: none;
+ border-left: none;
+/* align-self:last baseline; */
+
+}
+.info-item {
+  display: flex;       
+  align-items: center; 
+  margin-bottom: 8px;  
+  font-size: 12px;
+  gap: 5px;
+}
+/* .info-item .resume{
+    background-color: none;
+     width: 30px;   
+  height: 30px;
+} */
+.info-item .resume{
+    height: 30px;
+    width: 30px;
+}
+
+.info-item img {
+  width: 20px;   
+  height: 20px;
+   /* margin-right: 8px; */
+  background-color: #7979791a;
+  border: 1px solid#e0e0e0;
+  border-radius: 20%;
+  padding: 6px 6px;
+  border: none;
+  object-fit: contain;
+}
+
+.detail .socials{
+    /* width: 100%; */
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    /* margin-top: 30px; */
+     padding:16px 16px;
+     /* font-size: px; */
+     font-weight: 500;
+     border-left: none;
+     border-right: none;
+
+}
+.socials .sociallogo{
+    width: 40px;
+    height: 40px;
+}
+.icon-text{
+    width: 150;
+    /* border: 1px solid black; */
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    display: flex;
+    align-items: center;
+    padding:16px 16px;
+    gap: 10px;
+     font-family: "JetBrains Mono", monospace;
+     /* font-size: 20px; */
+     cursor: pointer;
+     transition: all 0.3s ease;;
+    
+}
+.social-text a:hover{
+    color: #3BB5FF;
+}
+.icon-text a{
+    font-weight: 10000;
+    font-size: 15px;
+}
+.info-text{
+    font-size: 14px;
+    font-family: "JetBrains Mono", monospace;
+    cursor: pointer;
+}
+.social-text a{
+   font-family: 'Roboto Condensed', sans-serif;
+   font-size: 20px;
+       color: #e0e0e0;
+        transition: color 0.3s ease, transform 0.3s ease;
+       
+}
+.icon-text:hover{
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      transform: scale(1.03);
+      background-color: rgba(255,255,255,0.05);
+       color: #e0e0e0;
+}
+.hireme{
+    /* height: 20px; */
+    width: 80px;
+    padding: 1px 4px;
+    font-size: 15px;
+    cursor: pointer;
+}
+@media(max-width:768px){
+    /* .pright h2 {
+    font-size: 1.2rem;
+  } */
+  .pright h4 {
+    font-size: 0.8rem;
+  }
+  .detail .socials{
+    /* width: 100%; */
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    /* margin-top: 30px; */
+     padding:12px 8px;
+     /* font-size: px; */
+     font-weight: 500;
+     border-left: none;
+     border-right: none;
+
+}
+.detail .icon-text{
+  padding:8px 8px ;
+}
+}
+@media(max-width:400px){
+    .pright h2 {
+    font-size: 1.2rem;
+  }
+  .pright h4 {
+    font-size: 0.6rem;
+  }
+  .detail .socials{
+    /* width: 100%; */
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 4px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    /* margin-top: 30px; */
+     padding:8px 4px;
+     /* font-size: px; */
+     font-weight: 500;
+     border-left: none;
+     border-right: none;
+
+}
+.detail .icon-text{
+  padding:4px 4px ;
+}
+}
