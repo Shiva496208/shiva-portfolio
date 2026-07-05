@@ -1,0 +1,206 @@
+.experiencemain{
+    margin-top: 30px;
+}
+
+.exp-card{
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 16px;
+    color: white;
+    cursor: pointer;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    transition: background 0.4s ease;
+}
+.exp-card:hover{
+    background-color: rgba(255,255,255,0.05);
+}
+
+.exp-toggle{
+    align-self: flex-start;
+    font-size: 12px;
+    color: #00bcd4;
+    font-family: "JetBrains Mono", monospace;
+    letter-spacing: 0.5px;
+}
+
+/* collapsible achievements */
+.exp-extra{
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    transition: max-height 0.5s ease, opacity 0.5s ease, padding 0.5s ease;
+}
+.exp-extraopen{
+    max-height: 600px;
+    opacity: 1;
+    padding: 10px 16px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    animation: expFadeIn 0.4s ease-in-out;
+}
+@keyframes expFadeIn{
+    from{ opacity: 0; transform: translateY(10px); }
+    to{ opacity: 1; transform: translateY(0); }
+}
+
+.exp-top{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.exp-logo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 46px;
+    height: 46px;
+    background-color: #7979791a;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    font-family: "JetBrains Mono", monospace;
+    font-weight: 700;
+    font-size: 22px;
+    color: #a0d8ff;
+}
+
+.exp-headtext{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.exp-role-row{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.exp-leftcol{
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.exp-company{
+    font-size: 18px;
+    font-weight: 600;
+    font-family: "JetBrains Mono", monospace;
+}
+
+.exp-role{
+    color: #c4c4c4;
+    font-size: 14px;
+}
+
+.exp-date{
+    font-size: 13px;
+    color: #00bcd4;
+    white-space: nowrap;
+    font-family: "JetBrains Mono", monospace;
+}
+
+.exp-project{
+    font-size: 1rem;
+    font-weight: 500;
+    color: #00bcd4;
+    font-family: "JetBrains Mono", monospace;
+    line-height: 1.5;
+}
+
+.exp-datecol{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 3px;
+}
+
+.exp-link{
+    width: fit-content;
+    font-size: 12px;
+    color: #00bcd4;
+    font-family: "JetBrains Mono", monospace;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+.exp-link:hover{
+    color: #a0d8ff;
+    text-decoration: underline;
+}
+
+.exp-tech{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.exp-tech button{
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: #c4c4c4;
+    padding: 4px 10px;
+    font-size: 12px;
+    cursor: default;
+    transition: all 0.2s ease-in-out;
+}
+.exp-tech button:hover{
+    background: rgba(255, 255, 255, 0.15);
+    border-color: rgba(255, 255, 255, 0.4);
+    color: #a0d8ff;
+}
+
+.exp-points{
+    list-style: none;
+    padding-left: 20px;
+    margin: 0;
+}
+.exp-points li{
+    list-style-type: disc;
+    margin-bottom: 10px;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: #e0e0e0;
+    font-family: "JetBrains Mono", monospace;
+}
+.exp-points li strong{
+    color: #ffffff;
+    font-weight: 600;
+}
+
+@media (max-width: 768px){
+    .exp-card{
+        padding: 8px;
+        gap: 10px;
+    }
+    .exp-logo{
+        width: 34px;
+        height: 34px;
+        font-size: 16px;
+    }
+    .exp-company{ font-size: 15px; }
+    .exp-role{ font-size: 12px; }
+    .exp-date{ font-size: 11px; }
+    .exp-project{ font-size: 12px; }
+    .exp-tech{ gap: 4px; }
+    .exp-tech button{
+        padding: 2px 6px;
+        font-size: 8px;
+    }
+    .exp-points li{
+        font-size: 11px;
+        margin-bottom: 6px;
+    }
+}
+
+@media (max-width: 400px){
+    .exp-card{
+        padding: 4px;
+        gap: 8px;
+    }
+    .exp-points{ padding-left: 16px; }
+    .exp-points li{ font-size: 10px; }
+    .exp-tech button{ font-size: 8px; }
+}

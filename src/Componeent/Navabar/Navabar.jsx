@@ -22,6 +22,16 @@ const Navabar = () => {
       </Link>
 
          <Link
+        to="experience"
+        spy={true}
+        smooth={true}
+        offset={-50}
+        duration={500}
+      >
+        Experience
+      </Link>
+
+         <Link
         to="skills"
         spy={true}       // tracks the active section
         smooth={true}    // smooth scrolling
@@ -32,7 +42,13 @@ const Navabar = () => {
         Skills
       </Link>
 
-      <Link to="projects" smooth={true} offset={-50} duration={500}>
+         <Link
+        to="projects"
+        spy={true}
+        smooth={true}
+        offset={-50}
+        duration={500}
+      >
         Projects
       </Link>
       {/* <Link to="contact" smooth={true} offset={-50} duration={500}>
