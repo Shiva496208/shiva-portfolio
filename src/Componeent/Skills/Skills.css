@@ -26,6 +26,14 @@
     height: 40px;
     width: 40px;
 }
+/* Monochrome/black icons -> make visible on dark theme */
+.skills .logodiv img.dark-icon{
+    filter: invert(1);
+}
+/* Dark brand-colour logos (e.g. Sentry purple) -> lift so they stay visible on the dark theme */
+.skills .logodiv img.brighten{
+    filter: brightness(1.7);
+}
 .heading{
     /* width: 100%; */
    font-family: 'Inter', sans-serif;
