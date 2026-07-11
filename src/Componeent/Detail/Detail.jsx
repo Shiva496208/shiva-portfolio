@@ -31,7 +31,7 @@ const Detail = () => {
         <div className="pright">
             <div className='up'><h2>Shiva Kumar</h2></div>
             <div className='down'><h4>I am into  </h4>
-            {show?<h4 className='animate'>Full-Stack Development</h4>: <h4 className='animate'>Software Development</h4>}</div>
+            {show?<h4 className='animate'>Software development</h4>: <h4 className='animate'>Web developement</h4>}</div>
         </div>
       </div>
   <div className="info">
@@ -53,7 +53,7 @@ const Detail = () => {
   </div>
     <div className="info-item">
     <img   src={resume5} alt="" />
-     <span className='info-text'><a href="https://drive.google.com/file/d/1brSvkrbiYw6lknxTJ6VAr-gLeVctGKNi/view">Get Resume</a></span>
+     <span className='info-text'><a href="https://drive.google.com/file/d/1JBBjVHPBZalDUv27UHpxM-xKNodbAoMP/view">Get Resume</a></span>
   </div>
 </div>
     <div className="socials">
