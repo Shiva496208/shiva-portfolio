@@ -53,7 +53,7 @@ const Detail = () => {
   </div>
     <div className="info-item">
     <img   src={resume5} alt="" />
-     <span className='info-text'><a href="https://drive.google.com/file/d/1JBBjVHPBZalDUv27UHpxM-xKNodbAoMP/view">Get Resume</a></span>
+     <span className='info-text'><a href="https://drive.google.com/file/d/1Sm1r9LQFrJ07B_EEESsBsLIRsniF4D_9/view">Get Resume</a></span>
   </div>
 </div>
     <div className="socials">

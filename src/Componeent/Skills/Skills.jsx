@@ -20,7 +20,7 @@ import vs from '../../assets/vs.png'
 // New work-stack skills — placeholder logos for now.
 // Replace these files in src/assets with your real PNGs (keep the same filenames).
 import Nextjs from '../../assets/nextjs.png'
-import Postgresql from '../../assets/postgresql.png'
+import mysql from '../../assets/mysql.png'
 import Redux from '../../assets/redux.png'
 import Tailwind from '../../assets/tailwind.png'
 import Express from '../../assets/express.png'
@@ -96,8 +96,8 @@ const Skills = () => {
     <label>MongoDB</label>
   </div>
   <div className="logodiv">
-    <img src={Postgresql} alt="PostgreSQL" />
-    <label>PostgreSQL</label>
+    <img src={mysql} alt="PostgreSQL" />
+    <label>MySQL</label>
   </div>
   {/* Integrations & monitoring */}
   <div className="logodiv">
